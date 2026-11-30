@@ -1,42 +1,45 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@noble/hashes@^2.2.0": "2.2.0",
+    "jsr:@noble/hashes@^2.4.0": "2.4.0",
     "jsr:@noble/secp256k1@^3.2.0": "3.2.0",
-    "jsr:@quentinadam/assert@~0.1.18": "0.1.18",
-    "jsr:@quentinadam/ensure@~0.1.6": "0.1.6",
-    "jsr:@quentinadam/hash@~0.1.16": "0.1.16",
-    "jsr:@quentinadam/uint8array-extension@~0.1.19": "0.1.19",
+    "jsr:@quentinadam/assert@~0.1.18": "0.1.20",
+    "jsr:@quentinadam/assert@~0.1.20": "0.1.20",
+    "jsr:@quentinadam/ensure@~0.1.6": "0.1.7",
+    "jsr:@quentinadam/ensure@~0.1.7": "0.1.7",
+    "jsr:@quentinadam/hash@~0.1.17": "0.1.17",
+    "jsr:@quentinadam/uint8array-extension@~0.1.19": "0.1.20",
+    "jsr:@quentinadam/uint8array-extension@~0.1.20": "0.1.20",
     "npm:typescript@^7.0.2": "7.0.2"
   },
   "jsr": {
-    "@noble/hashes@2.2.0": {
-      "integrity": "984d0f07d004ac13a6029ef2b200651b1572fcc952be4b313ef4e312ad696189"
+    "@noble/hashes@2.4.0": {
+      "integrity": "98c07ca19bfee03258d1755263384d9bc1e2e57f303b25584e5e9578ceae4953"
     },
     "@noble/secp256k1@3.2.0": {
       "integrity": "16c3482e6da33e3723557b25255e8f73105600c62a4633c78ba5771ffe877147"
     },
-    "@quentinadam/assert@0.1.18": {
-      "integrity": "33a484ad66cab3d5453f69730d49c05bded72b7ff1bd54b5cc3fc2327fe314ca"
+    "@quentinadam/assert@0.1.20": {
+      "integrity": "286af25454880c017d5a083f55c57758f052db7c7d6910224a448ba984dba789"
     },
-    "@quentinadam/ensure@0.1.6": {
-      "integrity": "67ac14be280165486613bab54c619bad1783e569601584c3ad63536f08610818",
+    "@quentinadam/ensure@0.1.7": {
+      "integrity": "90eec080fc86b88512c484304f0a55505c465f79b46bc018088def11698207ce",
       "dependencies": [
-        "jsr:@quentinadam/assert"
+        "jsr:@quentinadam/assert@~0.1.18"
       ]
     },
-    "@quentinadam/hash@0.1.16": {
-      "integrity": "e9ba62e5f1038202d99d97c8cd271c1b08c5fa5955f854002b626b62a32b47cd",
+    "@quentinadam/hash@0.1.17": {
+      "integrity": "ec7549b5725cb25ca43c655b52f8f6517fab1502436e86513582c88812ee9582",
       "dependencies": [
         "jsr:@noble/hashes",
-        "jsr:@quentinadam/ensure",
-        "jsr:@quentinadam/uint8array-extension"
+        "jsr:@quentinadam/ensure@~0.1.6",
+        "jsr:@quentinadam/uint8array-extension@~0.1.19"
       ]
     },
-    "@quentinadam/uint8array-extension@0.1.19": {
-      "integrity": "485b6b7fbc265502c11ccbe151f90f240b59399a40f9e3cef2003e36f950249a",
+    "@quentinadam/uint8array-extension@0.1.20": {
+      "integrity": "0f731f6abfc017cd869592dfbbfe1734340adfaa5dcb21e6979489ac337bac6a",
       "dependencies": [
-        "jsr:@quentinadam/assert"
+        "jsr:@quentinadam/assert@~0.1.18"
       ]
     }
   },
@@ -171,10 +174,10 @@
   "workspace": {
     "dependencies": [
       "jsr:@noble/secp256k1@^3.2.0",
-      "jsr:@quentinadam/assert@~0.1.18",
-      "jsr:@quentinadam/ensure@~0.1.6",
-      "jsr:@quentinadam/hash@~0.1.16",
-      "jsr:@quentinadam/uint8array-extension@~0.1.19",
+      "jsr:@quentinadam/assert@~0.1.20",
+      "jsr:@quentinadam/ensure@~0.1.7",
+      "jsr:@quentinadam/hash@~0.1.17",
+      "jsr:@quentinadam/uint8array-extension@~0.1.20",
       "npm:typescript@^7.0.2"
     ]
   }
